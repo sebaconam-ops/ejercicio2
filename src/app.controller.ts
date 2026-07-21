@@ -1,5 +1,6 @@
 import { Controller, Get } from '@nestjs/common';
 import { AppService } from './app.service';
+import { Tarea } from './tarea';
 
 @Controller()
 export class AppController {
@@ -13,5 +14,15 @@ export class AppController {
   @Get("categorias")
   getCategorias(): string[] {
     return this.appService.getCategorias();
+  }
+
+  @Get("completadas")
+  getTareasCompletadas(): Tarea[] {
+    return this.appService.getTareasCompletadas();
+  }
+
+  @Get("incompletas")
+  getTareasInompletas(): Tarea[] {
+    return this.appService.getTareasIncompletas();
   }
 }

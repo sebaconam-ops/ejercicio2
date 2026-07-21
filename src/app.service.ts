@@ -61,6 +61,20 @@ export class AppService {
     return categorias;
   }
 
+  getTareasCompletadas(): Tarea[] {
+    let tareasCompletadas: Tarea[] = []
+    tareasCompletadas = this.tareas.filter((tarea) => tarea.completada == true);
+
+    return tareasCompletadas;
+  }
+
+  getTareasIncompletas(): Tarea[] {
+    let tareasIncompletas: Tarea[] = []
+    tareasIncompletas = this.tareas.filter((tarea) => tarea.completada == false);
+
+    return tareasIncompletas;
+  }
+
   getHello(): string {
     return 'Hello World!';
   }
