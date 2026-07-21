@@ -75,6 +75,11 @@ export class AppService {
     return tareasIncompletas;
   }
 
+  getCategoriaTrabajo(): Tarea[] {
+    return this.tareas.filter((tarea) => tarea.categoria == "trabajo");
+  }
+
+
   getHello(): string {
     return 'Hello World!';
   }

@@ -25,4 +25,9 @@ export class AppController {
   getTareasInompletas(): Tarea[] {
     return this.appService.getTareasIncompletas();
   }
+
+  @Get("trabajo")
+  getCategoriaTrabajo(): Tarea[] {
+    return this.appService.getCategoriaTrabajo();
+  }
 }
